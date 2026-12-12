@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="public/worswitcher_logo.png" alt="WorSwitcher Logo" width="110" />
+  <img src="worswitcher_logo.png" alt="WorSwitcher Logo" width="110" />
   <h1>WorSwitcher</h1>
   <p><strong>Where your Physical makes Digital</strong></p>
   <p>
