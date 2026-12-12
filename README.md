@@ -1,16 +1,16 @@
 <div align="center">
-  <img src="worswitcher_logo.png" alt="WorSwitcher Logo" width="110" />
+  <img src="public/worswitcher_logo.png" alt="WorSwitcher Logo" width="110" />
   <h1>WorSwitcher</h1>
   <p><strong>Where your Physical makes Digital</strong></p>
   <p>
-    An independent, free, and open-source <strong>Blackmagic ATEM-style Digital Video Switcher & Multi-Bus Routing Matrix</strong> built for churches, ministries, and live production teams.
+    An independent, free <strong>Blackmagic ATEM-style Digital Video Switcher & Multi-Bus Routing Matrix</strong> built for churches, ministries, and live production teams.
   </p>
 
   <p>
     <img src="https://img.shields.io/badge/Version-1.0.0-800020?style=for-the-badge&logo=semver&logoColor=white" alt="Version 1.0.0" />
-    <img src="https://img.shields.io/badge/Platform-Windows-09090B?style=for-the-badge&logo=windows11&logoColor=white" alt="Platform Windows" />
-    <img src="https://img.shields.io/badge/License-Open%20Source-9F1239?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Open Source" />
-    <img src="https://img.shields.io/badge/Engine-Electron%20%2B%20WebGL-18181B?style=for-the-badge&logo=electron&logoColor=white" alt="Electron + WebGL" />
+    <img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-09090B?style=for-the-badge&logo=windows11&logoColor=white" alt="Platform Windows" />
+    <img src="https://img.shields.io/badge/Price-Free%20for%20Ministries-9F1239?style=for-the-badge&logo=heart&logoColor=white" alt="Free for Ministries" />
+    <img src="https://img.shields.io/badge/Engine-WebGL%20Hardware%20Accelerated-18181B?style=for-the-badge&logo=webgl&logoColor=white" alt="WebGL Engine" />
   </p>
 </div>
 
@@ -35,29 +35,8 @@ Most church setups overload a single application with camera switching, lyrics p
 
 ---
 
-### Download & Install (Windows)
-1. Navigate to the [**Releases**](https://github.com/zebbypogi/WorSwitcher/releases) page.
-2. Download **`WorSwitcher Setup 1.0.0.exe`** under **Assets**.
-3. Run the installer and follow the setup wizard *(if Windows SmartScreen appears, click **More info** → **Run anyway**)*.
-4. Launch **WorSwitcher** from your Desktop shortcut. Built-in auto-updates will notify you automatically whenever a new release is published.
+### Option 1: Quick Terminal Install (Windows PowerShell)
+Open **Windows Terminal** or **PowerShell** (`Win + X` → **Terminal**) and paste this command to automatically download and launch the latest **WorSwitcher** installer:
 
----
-
-### Run From Source (For Developers)
-Clone and build **WorSwitcher** locally using Node.js:
-
-```bash
-# 1. Clone the repository
-git clone https://github.com/zebbypogi/WorSwitcher.git
-
-# 2. Enter the project directory
-cd WorSwitcher
-
-# 3. Install dependencies
-npm install
-
-# 4. Run in development mode
-npm run dev
-
-# 5. Build standalone Windows .exe installer
-npm run build
+```powershell
+irm [https://github.com/zebbypogi/WorSwitcher/releases/latest/download/WorSwitcher.Setup.1.0.0.exe](https://github.com/zebbypogi/WorSwitcher/releases/latest/download/WorSwitcher.Setup.1.0.0.exe) -OutFile "$env:TEMP\WorSwitcherSetup.exe"; Start-Process "$env:TEMP\WorSwitcherSetup.exe"
