@@ -39,4 +39,4 @@ Most church setups overload a single application with camera switching, lyrics p
 Open **Windows Terminal** or **PowerShell** (`Win + X` → **Terminal**) and paste this command to automatically download and launch the latest **WorSwitcher** installer:
 
 ```powershell
-irm [https://github.com/zebbypogi/WorSwitcher/releases/latest/download/WorSwitcher.Setup.1.0.0.exe](https://github.com/zebbypogi/WorSwitcher/releases/latest/download/WorSwitcher.Setup.1.0.0.exe) -OutFile "$env:TEMP\WorSwitcherSetup.exe"; Start-Process "$env:TEMP\WorSwitcherSetup.exe"
+irm https://github.com/zebbypogi/WorSwitcher/releases/latest/download/WorSwitcher.Setup.1.0.0.exe -OutFile "$env:TEMP\WorSwitcherSetup.exe"; Start-Process "$env:TEMP\WorSwitcherSetup.exe"
