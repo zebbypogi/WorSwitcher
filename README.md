@@ -48,7 +48,7 @@ Clone and build **WorSwitcher** locally using Node.js:
 
 ```bash
 # 1. Clone the repository
-git clone [https://github.com/zebbypogi/WorSwitcher.git](https://github.com/zebbypogi/WorSwitcher.git)
+git clone https://github.com/zebbypogi/WorSwitcher.git
 
 # 2. Enter the project directory
 cd WorSwitcher
